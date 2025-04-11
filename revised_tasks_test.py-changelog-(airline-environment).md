@@ -1,5 +1,6 @@
 The following table documents where the new tasks in `revised_tasks_test.py` came from and what changes were made. All changes consisted of either updated instructions or action kwargs. On instructions, most changes applied a more assertive language to compel the AI-simulated user to strictly follow the instructions more and hallucinate less. On action kwargs, some changes fixed incorrect values, and some reflected tool definition improvements. On the former, one example was correcting the birthday date of a passenger. On the latter, the most common change was setting the `payment_id` to `None` for `update_reservation_baggages` actions that have `nonfree_baggages = 0`, in response to an equivalent change in `update_reservation_baggages` tool definition.
 
+Note that `revised_tasks_test.py` is designed for the airline environment, and more tests will be converted over time.
 
 | `revised_tasks_test.py` Task id | Modified from `tasks_test.py` Task id | Instructions changed | Action kwargs changed|
 |----------|----------|----------|----------|
