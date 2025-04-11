@@ -1,8 +1,8 @@
 This table documents where tasks in `revised_tasks_test.py` come from and what changes were made. All changes can be classified into these ones:
 - Stronger phrasing: instructions were improved with more assertive language to minimize hallucination
-- Bad action args: Action's kwargs were changed. Most of them consist of changing the `payment_id` to `None` for `update_reservation_baggages` actions that have `nonfree_baggages = 0`
+- Updated action args: Action's kwargs were changed. Most of them consist of changing the `payment_id` to `None` for `update_reservation_baggages` actions that have `nonfree_baggages = 0`
 
-| `revised_tasks_test.py` Task id | Modified from `tasks_test.py` Task id | Stronger phrasing | Bad action args|
+| `revised_tasks_test.py` Task id | Modified from `tasks_test.py` Task id | Instructions changed | Action kwargs changed|
 |----------|----------|----------|----------|
 | 0    | 0  | ✅   | ❌ |
 | 1    | 3  | NA   | NA |
