@@ -2,7 +2,7 @@ The following table documents where the new tasks in `revised_tasks_test.py` cam
 
 Note that `revised_tasks_test.py` is designed for the airline environment, and more tests will be converted over time.
 
-| `revised_tasks_test.py` Task id | Modified from `tasks_test.py` Task id | Instructions changed | Action kwargs changed| Dataset changed |
+| `revised_tasks_test.py` Task id | Modified from `tasks_test.py` Task id | Instructions improved | Action kwargs changed| Dataset changed |
 |----------|----------|----------|----------|----------|
 | 0    | 0  | ✅   | ❌ | ❌ |
 | 1    | 3  | ✅    | ✅  | ❌ |
